@@ -1,0 +1,134 @@
+*{
+     font-family: "Inter", sans-serif;
+}
+.banneContent h1{
+     font-size: 52px;
+     font-weight: 700;
+     text-align:center;
+     line-height: 35px;
+
+}
+.bannerContent p{
+     font-size: 22px;
+}
+
+.bannerContent h1 span{
+     color: rgb(111, 65, 11);
+    background-image: url("images/vec.png"); /* only the image */
+    background-repeat: no-repeat;            /* no repeat */
+    background-position: bottom;
+}
+.bannerContent br{
+     display: none;
+}
+.bannerContent  ul{
+     list-style:none;
+     font-size: 22px;
+}
+
+.bannerContent  ul li i{
+     color: rgb(65, 65, 216);
+}
+.bannerContentBtn button{
+     width: 50%;
+
+}
+.bannerContentBtn button{
+     
+     color: white;
+     padding: 9px 0px ;
+     background:linear-gradient(#0ACEFE,#2699fb);
+     border-radius: 9px;
+}
+.bannerForm h3{
+     font-size: 18px;
+     font-weight: 700;
+      padding: 10px;
+}
+
+.bannerForm {
+     padding: 10px;
+     border-radius: 10px;
+    
+}
+.bannerForm button{
+     width: 100%;
+       background:linear-gradient(#0ACEFE,#2699fb);
+       padding: 10px 0px;
+       border:none;
+       color: aliceblue;
+}
+.counterSection h2{
+     font-size: 30px;
+     font-weight: 700;
+     color:#0ACEFE ;
+
+
+}
+.highlight-section{
+     background-color: #f7faff;
+
+}
+.highlight-section h2{
+     color:#0A2134;
+     font-size: 36px;
+     font-weight: 700;
+
+}
+.highlight-section p{
+     font-size: 18px;
+}
+.highlightsItems h4{
+     font-size:20px;
+     font-weight: 600;
+}
+.highlightsItems img{
+     width: 80px;;
+}
+.highlightsItems p{
+      font-size:15px;
+
+}
+#navbarNav ul li a{
+     font-weight: bold;
+     margin-right: 15px;
+     color: #0ACEFE;
+     
+}
+#faq4 ul li{
+     list-style:none;
+
+}
+.tabItemsContent1 ul li{
+     list-style: none;
+}
+.tabItemsContent2 ul li{
+     list-style: none;
+}
+
+.tabItemsContent3 ul li{
+     list-style: none;
+}
+.tabItemsContent4 ul li{
+     list-style: none;
+}
+.tabItemsContent5 ul li{
+     list-style: none;
+}
+.tabItemsContent6 ul li{
+     list-style: none;
+}
+.tabItemsContent7 ul li{
+     list-style: none;
+}
+.tabMySystem .nav-pills .nav-link.active,.nav-pills.show>.nav-link{
+     background-color: #f2f4f7;
+     color: black;
+     border-radius: 0px;
+     border-bottom: solid blue;
+
+}
+.iframe{
+     width: 400px;
+     height: 300px;
+}

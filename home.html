@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>wesite</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/media.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!--Enquiry  Modal -->
+
+  <div class="modal fade" id="enModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="staticBackdropLabel">Enquirek Now</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form action="" class="bannerForm ">
+            <div class="text-center">
+              <h3>Book Your Free class Now</h3>
+            </div>
+
+            <p>2 days of free demo classes without paying in adnvanced!</p>
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="Email" class="form-control">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Phone</label>
+              <input type="text" class="form-control">
+            </div>
+
+
+            <div class="mt-3">
+              <button class="btn btn-outline">Registration Now</button>
+            </div>
+          </form>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="bookDemo">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="staticBackdropLabel">Book 2 days Demo</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form action="" class="bannerForm ">
+            <div class="text-center">
+              <h3>Book Your Free class Now</h3>
+            </div>
+
+            <p>2 days of free demo classes without paying in adnvanced</p>
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="Email" class="form-control">
+            </div>
+
+            <div class="mt-3">
+              <button class="btn btn-outline">Registration Now</button>
+            </div>
+          </form>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <header class="container-fluid">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav class="navbar navbar-expand-lg">
+            <a href="home.html" class="navbar-brand">
+              <img src="images/loho.svg">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="#key">About</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#form">Form</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#map">Address</a>
+                </li>
+              </ul>
+            </div>
+
+          </nav>
+          <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+            aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+                <img src="images/loho.svg" alt="error">
+              </h5>
+              <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="#">About</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Form</a>
+                </li>
+              </ul>
+
+
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <div class="carousel slide" data-bs-ride="carousel" id="slider1">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#slider1" data-bs-slide-to="0" class="active" aria-current="true"
+        aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#slider1" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#slider1" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="images/banner1.jpg" alt="" class="img-fluid">
+      </div>
+      <div class="carousel-item active">
+        <img src="images/banner.jpg" alt="" class="img-fluid">
+      </div>
+
+      <div class="carousel-item active">
+        <img src="images/banner1.jpg" alt="" class="img-fluid">
+      </div>
+
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#slider1" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#slider1" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+
+  </div>
+
+  <header class="container-fluid bg-white py-2 shadow-lg">
+    <div class="container">
+      <div class="row">
+        <figure class="col-lg-6  col-12 text-lg-start text-center mb-0 pb-0">
+          <img src="images/loho.svg" alt="error">
+        </figure>
+        <div class="col-lg-6  col-sm-12 btn-down">
+          <div class="d-flex gap-3 d-md-flex justify-content-md-end mt-3">
+            <button class="btn btn-outline-success" data-bs-toggle="tooltip" data-bs-placement="top"
+              data-bs-custom-class="custom-tooltip" data-bs-title="chat on whatsapp."><i class="fa-brands fa-whatsapp">
+
+              </i> chat with us</button>
+            <button class="btn btn-outline-primary" data-bs-toggle="popover" data-bs-placement="right"
+              data-bs-custom-class="custom-popover" data-bs-title="Custom popover" data-bs-content="Call us anytime."><i
+                class="fa-solid fa-phone"></i> Call Us</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="container-fluid py-lg-5  py-sm-4 py-3">
+
+    <div class="container">
+      <div class="row justify-content-between gy-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="bannerContent">
+            <h1>Career Apportunities<br><span>in Full Stack
+                <hr>
+              </span></h1>
+            <p>"Full Stack Development is so good, you only pay after placement."</p>
+            <ul class="m-0 p-0">
+              <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> specilization:perforanceFull Stack</li>
+              <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+              <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+            </ul>
+            <div class="bannerContentBtn   gap-3  d-flex  mt-3">
+              <button class="btn btn-outline" data-bs-toggle="modal" data-bs-target="#bookDemo">Book @ Days
+                Demo</button>
+              <button class="btn btn-outline" data-bs-toggle="modal" data-bs-target="#enModal"> <i
+                  class="fa-solid fa-download"></i> Download Curricuim</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <form action="" class="bannerForm shadow-lg" id="form">
+            <h3>Book Your Free class Now</h3>
+            <p> 2 days of free demo classes without paying in adnvanced !</p>
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="Email" class="form-control">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Phone</label>
+              <input type="text" class="form-control">
+            </div>
+
+
+            <div class="mt-3">
+              <button class="btn btn-outline">Registration Now</button>
+
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+    <div class="container shadow-lg mt-5 counterSection">
+      <div class="row row-col-lg-5 row-col-md-4  row-col-sm-3  p-4">
+        <div class="col">
+          <h2>100+</h2>
+          <p>Student trained</p>
+        </div>
+        <div class="col">
+          <h2>100+</h2>
+          <p>Student trained</p>
+        </div>
+        <div class="col">
+          <h2>100+</h2>
+          <p>Student trained</p>
+        </div>
+        <div class="col">
+          <h2>100+</h2>
+          <p>Student trained</p>
+        </div>
+        <div class="col">
+          <h2>100+</h2>
+          <p>Student trained</p>
+        </div>
+      </div>
+
+
+
+    </div>
+  </section>
+
+  <section class="container-fluid  highlight-section py-5" id="key">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col-12">
+          <h2 class="text-center">Key highlights of the course</h2>
+          <p>Full Stack Development involves working on both frontend and backend parts of a website or web app. A full
+            stack developer can build an entire project from start to finish.!</p>
+        </div>
+      </div>
+      <div class="row gy-3">
+        <div class="col-lg-4 col-sm-6 col-12">
+          <div class="bg-white p-3  d-flex align-items-start gap-3 highlightsItems">
+            <img src="images/h1.png">
+            <div>
+              <h4>Assignment & Modules Frontend Languages</h4>
+              <p>HTML CSS JS</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-sm-6 col-12">
+          <div class="bg-white p-3  d-flex align-items-start gap-3 highlightsItems">
+            <img src="images/h1.png">
+            <div>
+              <h4>Assignment & Modules backend</h4>
+              <p>PHP MySQL</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-sm-6 col-12">
+          <div class="bg-white p-3  d-flex align-items-start gap-3 highlightsItems">
+            <img src="images/h1.png">
+            <div>
+              <h4>Assignment & Modules fullstack</h4>
+              <p>Connection phpMyAdmin</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-sm-6 col-12">
+          <div class="bg-white p-3  d-flex align-items-start gap-3 highlightsItems">
+            <img src="images/h1.png">
+            <div>
+              <h4>Frameworks like Laravel</h4>
+              <p>Laravel adnvanced</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-sm-6 col-12">
+          <div class="bg-white p-3  d-flex align-items-start gap-3 highlightsItems">
+            <img src="images/h1.png">
+            <div>
+              <h4>Assignment & Modules on Git</h4>
+              <p>Test your command</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-sm-6 col-12">
+          <div class="bg-white p-3  d-flex align-items-start gap-3 highlightsItems">
+            <img src="images/h1.png">
+            <div>
+              <h4>Postman</h4>
+              <p>Test your knowledge</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="container-fluid py-5">
+
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <h2>Full Stack<br> Development Curriculum</h2>
+          <p class="text-center">Full Stack Development involves working on both frontend and backend parts of a website
+            or web app. A full stack developer can build an entire project from start to finish..</p>
+        </div>
+      </div>
+      <div class="row ">
+        <div class="col-12 tabMySystem">
+          <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#introduction"
+                type="button" role="tab" aria-controls="pills-home" aria-selected="true">Introduction</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#casestudy"
+                type="button" role="tab" aria-controls="pills-profile" aria-selected="false">CaseStudy</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#contact"
+                type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Contact</button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#address"
+                type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Address</button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#salary"
+                type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Salary</button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#career"
+                type="button" role="tab" aria-controls="pills-contact" aria-selected="false">career</button>
+            </li>
+
+          </ul>
+          <div class="tab-content" id="pills-tabContent">
+            <div class="tab-pane fade show active" id="introduction" role="tabpanel" aria-labelledby="pills-home-tab"
+              tabindex="0">
+              <div class="row shadow-lg p-4 tabItemsContent1">
+                <div class="col-12">
+                  <h3>Introduction</h3>
+                </div>
+                <div class="col-lg-6">
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Specialization:Performance Full Stack</li>
+                    <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> specilization:perforanceFull Stack</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                  </ul>
+                </div>
+                <div class="col-lg-6">
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Specialization:Performance Full Stack</li>
+                    <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> specilization:perforanceFull Stack</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                  </ul>
+                </div>
+              </div>
+
+
+            </div>
+            <div class="tab-pane fade" id="casestudy" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+              <div class="row shadow-lg p-4 tabItemsContent2">
+                <div class="col-12">
+                  <h3>casestudy</h3>
+                </div>
+                <div class="col-lg-6">
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Specialization:Performance Full Stack</li>
+                    <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> specilization:perforanceFull Stack</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                  </ul>
+
+                </div>
+                <div class="col-lg-6">
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Specialization:Performance Full Stack</li>
+                    <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> specilization:perforanceFull Stack</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-pane fade" id="contact" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+              <div class="row shadow-lg p-4 tabItemsContent3">
+                <div class="col-12">
+                  <h3>contact</h3>
+                </div>
+                <div class="col-lg-6">
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Specialization:Performance Full Stack</li>
+                    <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> specilization:perforanceFull Stack</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                  </ul>
+
+                </div>
+                <div class="col-lg-6">
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Specialization:Performance Full Stack</li>
+                    <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> specilization:perforanceFull Stack</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                  </ul>
+                </div>
+
+
+              </div>
+            </div>
+            <div class="tab-pane fade" id="address" role="tabpanel" aria-labelledby="pills-disabled-tab" tabindex="0">
+              <div class="row shadow-lg p-4 tabItemsContent4">
+                <div class="col-12">
+                  <h3>address</h3>
+                </div>
+                <div class="col-lg-6">
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Specialization:Performance Full Stack</li>
+                    <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> specilization:perforanceFull Stack</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                  </ul>
+                </div>
+
+                <div class="col-lg-6">
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Specialization:Performance Full Stack</li>
+                    <li class="mb-3"> <i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> specilization:perforanceFull Stack</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs.4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50% salary only </li>
+                  </ul>
+                </div>
+
+
+              </div>
+            </div>
+            
+                
+                
+            <div class="tab-pane fade" id="salary" role="tabpanel" aria-labelledby="pills-disabled-tab" tabindex="0">
+              <div class="row shadow-lg p-4 tabItemsContent6">
+                <div class="col-12">
+                  <h3>salary</h3>
+                </div>
+                <div class="col-lg-6">
+                  <h4>Full Stack Developer Salary</h4>
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Minimum Salary: Rs. 4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Performance-based incentives
+                      available</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> 50% of salary may be variable
+                      depending on performance</li>
+                  </ul>
+                </div>
+
+                <div class="col-lg-6">
+                  <h4>Laravel Developer Salary</h4>
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Minimum Salary: Rs. 4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Performance-based incentives
+                      available</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> 50% of salary may be variable
+                      depending on performance</li>
+                  </ul>
+                </div>
+
+
+              </div>
+            </div>
+            <div class="tab-pane fade" id="career" role="tabpanel" aria-labelledby="pills-disabled-tab" tabindex="0">
+              <div class="row shadow-lg p-4 tabItemsContent7">
+                <div class="col-12">
+                  <h3>career</h3>
+                </div>
+                <div class="col-lg-6">
+                  <h4>Full Stack Developer Responsibilities</h4>
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Develop frontend and backend web
+                      applications.</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Work with databases like MySQL or
+                      PostgreSQL.</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Implement responsive designs using
+                      Bootstrap, HTML, and CSS.</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Integrate APIs and third-party
+                      services.</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Debug, test, and optimize application
+                      performance.</li>
+                  </ul>
+                </div>
+
+                <div class="col-lg-6">
+                  <h4>Laravel Developer Responsibilities</h4>
+                  <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Develop web applications using
+                      Laravel framework.</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Implement MVC architecture and follow
+                      coding standards.</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Work with databases and write
+                      optimized queries.</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Integrate APIs and third-party
+                      packages.</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check me-2"></i> Maintain and update existing Laravel
+                      projects.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+
+
+
+
+
+          </div>
+        </div>
+      </div>
+  </section>
+
+
+  <section class="container-fluid   py-5 bg-secondary-subtle">
+    <div class="container">
+      <div class="row  justify-content-center">
+        <div class="col-lg-8">
+          <h2 class="text-center">Full Stack Development Course<br>
+          </h2>
+          <p class="text-center">Full Stack Development involves working on both frontend and backend parts of a website
+            or web app. A full stack developer can build an entire project from start to finish..</p>
+
+
+
+          <div class="accordion accordion-flush" id="accordionFlushExample">
+            <div class="accordion-item mb-3">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"
+                  class="accordion-collapse collapse show">
+                  💻 1. Frontend Development
+                </button>
+              </h2>
+
+              <div id="faq1">
+                <div class="accordion-body">
+                  <ul>
+                    <li><strong>Main Technologies:</strong></li>
+                    <li>HTML – Structure of the webpage</li>
+                    <li>CSS – Styling and layout</li>
+                    <li>JavaScript – Interactivity and animations</li>
+                    <li>Frameworks/Libraries: React, Angular, Vue.js, Bootstrap</li>
+                  </ul>
+
+                </div>
+              </div>
+            </div>
+
+
+            <div class="accordion-item mb-3">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq2">
+                  ⚙️ 2. Backend Development
+                </button>
+              </h2>
+
+              <div id="faq2" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                  <ul>
+                    <li><strong>Main Technologies:</strong></li>
+                    <li>Languages: PHP, Python, Java, Node.js, Ruby</li>
+                    <li>Databases: MySQL, MongoDB, PostgreSQL</li>
+                    <li>Frameworks: Laravel, Django, Express.js, Spring</li>
+                  </ul>
+
+                </div>
+              </div>
+
+            </div>
+            <div class="accordion-item mb-3">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq3">
+                  🌐 3. Full Stack Development
+                </button>
+              </h2>
+
+              <div id="faq3" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                  <ul>
+                    <li><strong>Main Technologies:</strong> Combination of frontend + backend tools</li>
+                    <li>Example: HTML, CSS, JavaScript (frontend) + Node.js, Python, PHP (backend)</li>
+                    <li><strong>Responsibilities:</strong> Building complete web applications</li>
+                    <li>Connecting frontend with backend via APIs</li>
+                    <li>Managing databases and server deployment</li>
+                  </ul>
+
+                </div>
+              </div>
+
+            </div>
+            <div class="accordion-item mb-3">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq4">
+                  ✅ 4 Benefits:
+
+                </button>
+              </h2>
+
+              <div id="faq4" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                  <ul>
+                    <li>✅ Complete understanding of web projects</li>
+                    <li>✅ Higher salary potential</li>
+                    <li>✅ Ability to work independently on full projects</li>
+                    <li>✅ More flexible job opportunities</li>
+                  </ul>
+                </div>
+              </div>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section id="map" class="py-5">
+    <div class="container">
+      <div class="row">
+
+        <!-- Map Column -->
+        <div class="col-lg-6 col-md-12 mb-4">
+          <h2>Our Location</h2>
+
+          <iframe class="iframe"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3761.817298099918!2d72.8220183737481!3d19.463442439698042!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7a950105b825d%3A0xc4bed2897ac42698!2sJivdani%20Temple%20Mahadwaar%2C%20Virar!5e0!3m2!1sen!2sin!4v1760775384343!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+
+        </div>
+
+        <!-- Contact Details Column -->
+        <div class="col-lg-6 col-md-12">
+          <h2>Contact Us</h2>
+          <p><strong>Address:</strong> 123 Street, City, Country</p>
+          <p><strong>Phone:</strong> +91 9876543210</p>
+          <p><strong>Email:</strong> info@example.com</p>
+          <p><strong>Website:</strong> www.example.com</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+    const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))</script>
+  <script>const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+    const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))</script>
+</body>
+
+
+</html>

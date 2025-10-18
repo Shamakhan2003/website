@@ -1,0 +1,61 @@
+
+@media only screen and (min-width:200px) and (max-width:575px){
+    .btn-down{
+    position: fixed;
+    bottom: 10px;
+    display: flex;
+    left:0px;
+    gap: 10px;
+    
+    
+    }
+
+
+    .banneContent h1{
+     font-size:28px;
+     font-weight: 700;
+     text-align:center;
+     line-height: 15px;
+    }
+
+
+    .bannerContentBtn{
+      flex-direction: column;
+    }
+    .bannerContentBtn button{
+    width:100%;
+
+    }
+    .bannerForm {
+     padding: 20px;
+    
+     }
+.highlight-section h2{
+    font-size: 28px;
+}
+}
+
+@media  only screen and (min-width:573px) and (max-width:768px){
+    .btn-down{
+    position: fixed;
+    bottom: 10px;
+    display: flex;
+    left: auto;
+    gap: 10px;
+  
+    
+    }
+}
+
+
+
+
+
+.bannerContent p,.bannerContent ul li{
+    font-size: 16px;
+}
+@media(min-width:1400px){
+    .container,.container-lg,.container-md,.container-sm,.container-xl,.container-xxl{
+        max-width: 1170px;
+    }
+}
